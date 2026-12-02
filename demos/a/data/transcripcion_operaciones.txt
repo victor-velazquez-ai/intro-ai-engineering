@@ -1,0 +1,33 @@
+DATOS FICTICIOS — MERIDIAN LOGISTICS
+Reunión de operaciones del lunes 30 de noviembre de 2026, 08:30 CT.
+
+01 Carla: Buenos días. Revisemos el impacto del cierre parcial en la ruta de El Paso.
+02 Diego: Tenemos seis envíos con una demora estimada de entre tres y cinco horas.
+03 Lucía: Dos de esos envíos llevan productos con control de temperatura.
+04 Mateo: Atención al cliente todavía no recibió una hora confirmada de llegada.
+05 Carla: No comuniquemos una hora exacta hasta que tráfico confirme la nueva ruta.
+06 Diego: El proveedor alterno puede recibir dos remolques en Phoenix.
+07 Lucía: Para los otros cuatro necesitamos mantener las sondas activas.
+08 Mateo: Aurora Retail y Greenline Pharma pidieron una actualización por escrito.
+09 Carla: Yo confirmaré con el almacén de Phoenix la capacidad extra antes de las 11:00 de mañana.
+10 Diego: De acuerdo, y dejaré visibles los cambios para el turno de la tarde.
+11 Diego: Actualizaré el ETA de los seis envíos en el tablero antes de las 14:00 de hoy.
+12 Lucía: Tengo los números de serie de las sondas, pero debo cruzarlos con cada remolque.
+13 Lucía: Te enviaré la lista de unidades que requieren sonda de temperatura mañana antes de las 10:00.
+14 Mateo: En los avisos indicaré que el horario sigue sujeto a confirmación.
+15 Mateo: Yo redacto el aviso para Aurora Retail y Greenline Pharma antes de las 16:00 de hoy.
+16 Carla: Perfecto. El aviso debe pasar por revisión de operaciones antes de enviarse.
+17 Diego: ¿Incluimos también los envíos que todavía están dentro de la ventana de SLA?
+18 Carla: Sí, pero separados de los que ya superaron el límite.
+19 Lucía: El sensor del remolque 18 reportó una lectura irregular a las 07:50.
+20 Diego: La segunda lectura fue normal; aún no sabemos si fue un error del sensor.
+21 Carla: Documentemos el dato, sin afirmar que hubo una excursión de temperatura.
+22 Mateo: Puedo preparar una plantilla para ese tipo de actualización más adelante.
+23 Lucía: Hoy priorizaré el cruce de sondas y después revisaré la plantilla con Mateo.
+24 Diego: El desvío añade cuarenta millas, pero evita el tramo cerrado.
+25 Carla: No necesitamos aprobar costos adicionales en esta llamada.
+26 Mateo: Entonces los mensajes solo cubrirán estado, siguiente revisión y canal de contacto.
+27 Lucía: También dejaré los registros del sensor adjuntos al expediente interno.
+28 Carla: Agendaré una revisión de seguimiento para el miércoles a las 09:00.
+29 Diego: En esa revisión ya tendremos el cierre real de los seis envíos.
+30 Carla: Cerramos. Si aparece un riesgo de seguridad, escálenlo sin esperar a la reunión.

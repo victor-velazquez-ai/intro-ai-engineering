@@ -1,0 +1,17 @@
+{
+  "premium": {
+    "max_horas_retraso": 4,
+    "accion": "Avisar al cliente y abrir revisión prioritaria.",
+    "nota": "No prometer compensación: requiere revisión humana."
+  },
+  "estandar": {
+    "max_horas_retraso": 12,
+    "accion": "Avisar al cliente en el siguiente corte operativo.",
+    "nota": "No prometer una hora exacta sin confirmación."
+  },
+  "basico": {
+    "max_horas_retraso": 24,
+    "accion": "Registrar el retraso y actualizar el seguimiento.",
+    "nota": "No prometer compensación automática."
+  }
+}

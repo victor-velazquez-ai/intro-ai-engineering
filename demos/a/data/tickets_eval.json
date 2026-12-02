@@ -1,0 +1,22 @@
+[
+  {"id":"T001","texto":"El envío con insulina refrigerada debía llegar esta mañana y sigue detenido. Necesitamos ayuda inmediata.","categoria":"retraso","urgencia":"alta"},
+  {"id":"T002","texto":"Mis zapatos debían llegar ayer y el rastreo dice que vienen tarde. ¿Pueden revisar?","categoria":"retraso","urgencia":"baja"},
+  {"id":"T003","texto":"Las piezas para nuestra línea de producción no llegaron y la planta está detenida desde las 06:00.","categoria":"retraso","urgencia":"alta"},
+  {"id":"T004","texto":"El seguimiento no se actualiza desde el viernes y quiero saber dónde está mi pedido.","categoria":"retraso","urgencia":"baja"},
+  {"id":"T005","texto":"Una caja marcada como producto químico está goteando en nuestro muelle. ¿Qué hacemos?","categoria":"daño","urgencia":"alta"},
+  {"id":"T006","texto":"La caja llegó abollada, pero el producto parece funcionar. Quiero dejar constancia.","categoria":"daño","urgencia":"baja"},
+  {"id":"T007","texto":"El monitor médico llegó con la pantalla rota y se necesita para pacientes esta tarde.","categoria":"daño","urgencia":"alta"},
+  {"id":"T008","texto":"Uno de los seis vasos llegó quebrado. Conservé la caja y puedo enviar fotos.","categoria":"daño","urgencia":"baja"},
+  {"id":"T009","texto":"Veo un cobro duplicado de 48 dólares por el mismo envío y quisiera solicitar el reembolso.","categoria":"reembolso","urgencia":"baja"},
+  {"id":"T010","texto":"El cargo duplicado de 18,400 dólares agotó hoy el crédito de nuestra operación. Necesito que lo escalen.","categoria":"reembolso","urgencia":"alta"},
+  {"id":"T011","texto":"Cancelé el servicio antes de la recolección. ¿Cómo solicito que revisen mi reembolso?","categoria":"reembolso","urgencia":"baja"},
+  {"id":"T012","texto":"Hay un cargo de 9,700 dólares que nadie en la empresa reconoce y está bloqueando los despachos de hoy.","categoria":"reembolso","urgencia":"alta"},
+  {"id":"T013","texto":"El paquete aún no sale del almacén. Quisiera cambiar la entrega del 210 al 212 de Pine Street.","categoria":"cambio_direccion","urgencia":"baja"},
+  {"id":"T014","texto":"Los insumos médicos salen hoy hacia el hospital equivocado. La dirección correcta es la sede norte.","categoria":"cambio_direccion","urgencia":"alta"},
+  {"id":"T015","texto":"Olvidé agregar Suite 300 a la dirección y el rastreo todavía dice etiqueta creada.","categoria":"cambio_direccion","urgencia":"baja"},
+  {"id":"T016","texto":"La entrega de alimentos perecederos está programada para hoy, pero aparece la dirección de nuestra oficina anterior.","categoria":"cambio_direccion","urgencia":"alta"},
+  {"id":"T017","texto":"¿Me pueden enviar una copia de la factura de octubre para contabilidad?","categoria":"otro","urgencia":"baja"},
+  {"id":"T018","texto":"Un camión con el logo de Meridian está derramando combustible junto a la salida 22.","categoria":"otro","urgencia":"alta"},
+  {"id":"T019","texto":"Quiero conocer los requisitos para abrir una cuenta empresarial con ustedes.","categoria":"otro","urgencia":"baja"},
+  {"id":"T020","texto":"Recibí un enlace que dice ser de Meridian y me pide la contraseña de la cuenta. ¿Es legítimo?","categoria":"otro","urgencia":"alta"}
+]

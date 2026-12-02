@@ -1,0 +1,20 @@
+DATOS FICTICIOS — MERIDIAN LOGISTICS
+
+De: Elena Ruiz <elena.ruiz@northstar.example>
+Para: soporte@meridian.example
+Asunto: Incidente INC-2048 — entrega incompleta en Austin
+
+Hola, equipo de Meridian:
+
+La entrega de Northstar Clinics prevista para hoy llegó incompleta. El envío
+MER-4451 contiene cuatro cajas y falta la caja 4, que incluye sensores de
+temperatura. Además, el envío MER-4452 llegó con el embalaje exterior mojado,
+aunque el contenido visible parece intacto.
+
+La recepción ocurrió a las 09:35 en la clínica de Austin. Necesitamos saber si
+debe aislarse MER-4452 y localizar la caja faltante antes del turno de mañana.
+No hay personas lesionadas ni fuga de material. Pueden contactar a Elena Ruiz
+en el teléfono ficticio +1 555 010 2048.
+
+Gracias,
+Elena

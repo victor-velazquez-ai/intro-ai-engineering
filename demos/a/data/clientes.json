@@ -1,0 +1,12 @@
+[
+  {"cliente_id": "C001", "nombre": "Aurora Retail", "nivel_sla": "premium", "contacto": "operaciones@aurora.example"},
+  {"cliente_id": "C002", "nombre": "Bluebird Foods", "nivel_sla": "estandar", "contacto": "logistica@bluebird.example"},
+  {"cliente_id": "C003", "nombre": "Cascade Medical", "nivel_sla": "premium", "contacto": "recepcion@cascade.example"},
+  {"cliente_id": "C004", "nombre": "Delta Auto", "nivel_sla": "premium", "contacto": "planta@delta-auto.example"},
+  {"cliente_id": "C005", "nombre": "Estrella Home", "nivel_sla": "basico", "contacto": "compras@estrella.example"},
+  {"cliente_id": "C006", "nombre": "Falcon Parts", "nivel_sla": "estandar", "contacto": "trafico@falcon.example"},
+  {"cliente_id": "C007", "nombre": "Greenline Pharma", "nivel_sla": "premium", "contacto": "cadena-frio@greenline.example"},
+  {"cliente_id": "C008", "nombre": "Horizon Tech", "nivel_sla": "estandar", "contacto": "warehouse@horizon.example"},
+  {"cliente_id": "C009", "nombre": "Indigo Market", "nivel_sla": "premium", "contacto": "abasto@indigo.example"},
+  {"cliente_id": "C010", "nombre": "Juniper Labs", "nivel_sla": "basico", "contacto": "lab@juniper.example"}
+]
